@@ -11,5 +11,5 @@ methods: {
 
 ### 动态绑定属性或id
 ````
- <a class="b-title"  v-bind:id="oitem._id" @click="jumpDetail(oitem._id)" title="点击查看文章"></a>
+ <a class="b-title"  v-bind:id="oitem._id" @click="jumpDetail(oitem._id)"></a>
 ````
